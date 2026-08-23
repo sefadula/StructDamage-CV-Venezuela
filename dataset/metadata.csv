@@ -2,3 +2,6 @@ building_id,state,municipality,sector,structural_system,levels,construction_year
 VE-2026-001,La Guaira,Vargas,Macuto,Reinforced Concrete Frames,8,1975,1967_Norm,Irregular,Yes,Total Collapse,F1_Near_Field_Directivity,Confirmed,https://commons.wikimedia.org/...,Authorized_CC_BY
 VE-2026-002,Distrito Capital,Chacao,El Rosal,Dual System (Walls/Frames),12,1990,1982_Norm,Regular,No,Partial Collapse_Node_Failure,F3_Architectural_Configuration,Expert_Hypothesis,https://commons.wikimedia.org/...,Pending
 VE-2026-003,Yaracuy,San Felipe,Cocorote,Unreinforced Masonry,3,1985,None,Irregular,No,Severe_Shear_Cracking,F7_Construction_Quality,General_Typology,https://commons.wikimedia.org/...,Authorized_Public_Domain
+VE-2026_OasisBeach,La Guaira,Vargas,Playa Grande,Reinforced Concrete Frames,13,None,None,Unknown,Unknown,Total Collapse,Unknown,Confirmed,https://x.com/pedrista8_/status/2069983558899212474,Pending
+VE-2026_GranTerraza,La Guaira,Vargas,Caraballeda,None,9,None,None,Unknown,Unknown,Total Collapse,Unknown,Confirmed,https://www.instagram.com/p/DaYgnCHkbMP/?img_index=15,Pending
+VE-2026_PuntaBrava,La Guaira,Vargas,Macuto,None,19,1970,None,Unknown,Unknown,Unknown,Unknown,Confirmed,https://www.tiktok.com/@carolina_mayora/video/7655356029022063879,Pending
